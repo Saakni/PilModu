@@ -1,0 +1,7 @@
+# Derleme çıktısı (derle.ps1 üretir)
+bin/
+*.pdb
+obj/
+
+# Claude oturum dosyaları
+.claude/
